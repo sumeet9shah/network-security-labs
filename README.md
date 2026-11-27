@@ -10,7 +10,7 @@ Hands-on labs on practical network security, covering network scanning and packe
 ## Lab Environment
 
 - Attacker: Kali Linux (192.168.56.101)
-- Target: FILL ME (192.168.56.102)
+- Target: Metasploitable 2 (192.168.56.102)
 - Network: VirtualBox Host-Only (192.168.56.0/24)
 
 ## Skills Demonstrated
